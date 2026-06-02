@@ -1,0 +1,7 @@
+google-genai
+ddgs
+wikipedia-api
+chromadb
+python-dotenv
+rich
+streamlit
